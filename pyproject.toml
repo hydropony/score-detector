@@ -1,0 +1,28 @@
+[project]
+name = "ftc-scores"
+version = "0.1.0"
+description = "Extract per-match FTC auto/teleop scores from a recorded livestream"
+readme = "README.md"
+authors = [
+    { name = "Mikhail Golubkov", email = "mgolubkov@tudelft.nl" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "openpyxl>=3.1.5",
+    "pytesseract>=0.3.13",
+    "yt-dlp>=2026.11.23",
+]
+
+[project.scripts]
+ftc-scores = "ftc_scores.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

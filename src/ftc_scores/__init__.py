@@ -1,0 +1,1 @@
+"""FTC livestream score extractor."""
